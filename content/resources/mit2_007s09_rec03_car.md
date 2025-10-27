@@ -5,8 +5,6 @@ description: This resource contains information about gather materials, componen
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/683368a32109b735839724ab8a96e90f_MIT2_007s09_rec03_car.pdf
 file_size: 1457375
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

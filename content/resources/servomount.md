@@ -4,8 +4,6 @@ description: This resource is a supporting file for creating CAD drawings.
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/f2f28cd0260af1e12ce3bdaed8bcd5b7_servomount.SLDPRT
 file_size: 148480
 file_type: application/msword
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

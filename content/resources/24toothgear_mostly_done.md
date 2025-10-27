@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/0d30b237944ffd6d829415b35e9b5c0c_24toothgear_mostly_done.SLDPRT
 file_size: 302592
 file_type: application/msword
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

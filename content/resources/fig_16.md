@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/fc0a9eed0ce7ac7ec43cb2e69647e9ab_fig_16.jpg
 file_size: 19839
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

@@ -4,8 +4,6 @@ description: This resource is a supporting file for CAD parts.
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/0bbef5a642bcb8bcd16c76327607bf45_lec09_parts.zip
 file_size: 343876
 file_type: application/zip
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

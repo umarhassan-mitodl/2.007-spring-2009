@@ -5,8 +5,6 @@ description: This resource contains information about scheduling, ideas for lab 
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/1476146bb873956b39ad4f48b74b24e9_MIT2_007s09_rec02_organization.pdf
 file_size: 252142
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

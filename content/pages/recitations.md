@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides materials taken from several different recitations
   instructors for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 ocw_type: CourseSection

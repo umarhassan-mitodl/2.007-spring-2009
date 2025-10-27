@@ -4,8 +4,6 @@ description: This resource is a special file for window mechanism.
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/1c12b87aa0121ad579a0b49fec3b6b12_window08.SLDPRT
 file_size: 93696
 file_type: application/msword
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

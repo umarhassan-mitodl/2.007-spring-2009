@@ -5,8 +5,6 @@ description: This resource contains information about international collegiate d
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/95532fc1350920a78ff28af515ad4d1d_MIT2_007s09_lec01_FSAE.pdf
 file_size: 285375
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

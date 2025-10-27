@@ -5,8 +5,6 @@ description: This resource contains information about the homework board, the ba
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/bd54e0cfe824aa4415c58a9df27d121b_MIT2_007s09_lec14_note.pdf
 file_size: 999901
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

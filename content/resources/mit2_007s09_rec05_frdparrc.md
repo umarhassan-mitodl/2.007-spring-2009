@@ -5,8 +5,6 @@ description: This resource contains information about functional requirements, d
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/4a3aae1c27bc5fa5cedb7df484acce90_MIT2_007s09_rec05_frdparrc.pdf
 file_size: 50627
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

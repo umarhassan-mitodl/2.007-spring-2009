@@ -5,8 +5,6 @@ description: This resource contains information about agenda, section logistics 
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/0940c97d060cd6c1d05313e03a75e0b7_MIT2_007s09_rec01_introduction.pdf
 file_size: 158968
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: This resource contains information about gears ? basics, terminolog
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/c72e70d7d9ad5e2d5a23bd4fe57734ae_MIT2_007s09_lec12_note.pdf
 file_size: 1276561
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

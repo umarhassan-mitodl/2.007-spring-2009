@@ -3,8 +3,6 @@ content_type: page
 description: This syllabus section provides information on course objectives, lecture
   and lab sessions, meeting times, grading, submission of work, late policy, time
   commitment and expectations, and academic honesty policies.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -228,5 +226,5 @@ The fundamental principle of academic integrity is that one must fairly represen
 6.  You **copy** verbatim all or part of a write-up **from another student**. You must cite the person by name. Very little partial credit will be given.
 7.  **Verbatim copying of any material which you submit for credit without reference to the source is considered to be academically dishonest.**
 
-{{< sup "1" >}} [http://www4.ncsu.edu/unity/lockers/users/f/felder/public/Columns/Objectives.html](http://www4.ncsu.edu/unity/lockers/users/f/felder/public/Columns/Objectives.html)  
+{{< sup "1" >}} {{% resource_link "a8e8249c-73f6-4b77-9f3f-4e7e70df432c" "http://www4.ncsu.edu/unity/lockers/users/f/felder/public/Columns/Objectives.html" %}}  
 {{< sup "2" >}} This academic honesty policy is adapted from the policy used in 16.010-040 Unified Engineering

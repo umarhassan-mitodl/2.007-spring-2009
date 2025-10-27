@@ -5,8 +5,6 @@ description: This resource contains information about potential 2.007-EVT projec
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/d28a5f0aa61c74a01e83861fc2d618ea_MIT2_007s09_lec01_EVT.pdf
 file_size: 298027
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

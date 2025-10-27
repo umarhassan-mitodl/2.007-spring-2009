@@ -898,7 +898,7 @@ available as needed in lab
 4 max.
 {{< tdclose >}}
 {{< tdopen >}}
-double shielded ball bearings - [specs](http://www.rbcbearings.com/ballbearings/detail.asp?PartNumber=402-2V)
+double shielded ball bearings - {{% resource_link "ee606566-2797-4784-b561-f193d75a5ee5" "specs" %}}
 {{< tdclose >}}
 
 {{< trclose >}}

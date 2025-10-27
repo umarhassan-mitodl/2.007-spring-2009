@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides information on the design project of the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection
@@ -241,6 +239,6 @@ The 2.007 theme changes every year to provide an ongoing challenge for students 
 *   {{% resource_link fa8af559-9815-ed4c-985d-5a5148cd3f34 "Using the Control System" %}}
 *   Contest Video: The 2005 contest Tic Tech Toe contest was videotaped over two nights, Ses #24 and the next day.
     
-    First Round ([MP4 - 395MB](https://archive.org/download/MIT2.007S09/ocw-2.007-first-round-12may2005-220k.mp4))
+    First Round ({{% resource_link "15b18e31-ac3f-451d-8d8e-12f77746e4a3" "MP4 - 395MB" %}})
     
-    Finals ([MP4 - 638MB](https://archive.org/download/MIT2.007S09/ocw-2.007-finals-13may2005-220k.mp4))
+    Finals ({{% resource_link "3ea3eb8b-7d94-48a8-a093-6efcbc3931e2" "MP4 - 638MB" %}})

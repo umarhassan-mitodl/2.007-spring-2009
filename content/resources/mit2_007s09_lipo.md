@@ -4,8 +4,6 @@ description: This resource contains information about lithium polymer batteries.
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/1acdd874030b4002de18c026b881109d_MIT2_007s09_LiPo.pdf
 file_size: 192792
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

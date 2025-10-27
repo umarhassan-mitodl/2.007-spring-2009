@@ -4,8 +4,6 @@ description: his resource contains the solution for home work 2.
 file: /courses/2-007-design-and-manufacturing-i-spring-2009/a4014b6019c2c4067870fa2d12e463d9_MIT2_007s09_sol_hw02.pdf
 file_size: 533577
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
